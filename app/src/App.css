@@ -1,0 +1,39 @@
+/* App-specific styles */
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(59, 110, 145, 0.2);
+  color: #0F172A;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid #3B6E91;
+  outline-offset: 2px;
+}
+
+/* Image loading placeholder */
+img {
+  background-color: #E8EEF3;
+}
+
+/* Prevent text selection on interactive elements */
+button,
+a {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Better touch targets on mobile */
+@media (max-width: 640px) {
+  button,
+  a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

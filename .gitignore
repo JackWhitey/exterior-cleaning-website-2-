@@ -1,0 +1,18 @@
+.DS_Store
+
+# dependencies
+app/node_modules/
+
+# build output
+app/dist/
+
+# local environment
+app/.env
+app/.env.*
+!app/.env.example
+
+# logs
+app/npm-debug.log*
+app/yarn-debug.log*
+app/yarn-error.log*
+app/pnpm-debug.log*
