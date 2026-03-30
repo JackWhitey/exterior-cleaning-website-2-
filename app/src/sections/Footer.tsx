@@ -1,4 +1,5 @@
 import { Facebook, Instagram, MapPin } from 'lucide-react'
+import BrandLogo from '../components/BrandLogo'
 
 const footerLinks = {
   services: [
@@ -37,11 +38,19 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <a href="#" className="inline-block font-display font-bold text-2xl mb-4">
-              White's
+            <a
+              href="#"
+              className="inline-block mb-5"
+              onClick={(e) => {
+                e.preventDefault()
+                window.scrollTo({ top: 0, behavior: 'smooth' })
+              }}
+              aria-label="White's Exterior Cleaning"
+            >
+              <BrandLogo framed imageClassName="h-20 w-auto" />
             </a>
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
-              Professional exterior cleaning services for homes and businesses across Worthing and West Sussex.
+              Professional exterior cleaning services for homes and businesses across West Sussex.
             </p>
             <div className="flex items-center gap-3">
               <a

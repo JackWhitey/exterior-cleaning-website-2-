@@ -2,21 +2,24 @@ import { useEffect, useRef, useState } from 'react'
 import { MapPin, Navigation } from 'lucide-react'
 
 const areas = [
-  'Worthing',
-  'Lancing',
-  'Sompting',
-  'Shoreham-by-Sea',
-  'Goring',
-  'Ferring',
-  'Rustington',
+  'Chichester',
+  'Bognor Regis',
+  'Barnham',
   'Littlehampton',
-  'Brighton',
-  'Hove',
+  'Rustington',
   'Angmering',
-  'Findon',
+  'Arundel',
+  'Worthing',
+  'Shoreham-by-Sea',
+  'Lancing',
+  'Steyning',
   'Storrington',
   'Pulborough',
-  'Arundel',
+  'Billingshurst',
+  'Horsham',
+  'Burgess Hill',
+  'Haywards Heath',
+  'Crawley',
 ]
 
 const Areas = () => {
@@ -54,10 +57,10 @@ const Areas = () => {
               Areas We Cover
             </span>
             <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-near-black leading-[0.95] tracking-[-0.02em] uppercase mb-6">
-              Serving Worthing<br />And Beyond
+              Serving West Sussex<br />County-Wide
             </h2>
             <p className="text-lg text-slate-text leading-relaxed mb-8">
-              We provide exterior cleaning services across Worthing and surrounding towns in West Sussex. From coastal properties to inland homes, we've got you covered.
+              We provide exterior cleaning services across West Sussex, covering coastal towns, inland villages and larger market towns. From Chichester to Crawley and from Worthing to Horsham, we've got your property covered.
             </p>
 
             {/* Coverage Info */}
@@ -67,8 +70,8 @@ const Areas = () => {
                   <Navigation className="w-6 h-6 text-trust-blue" />
                 </div>
                 <div>
-                  <p className="font-display font-bold text-near-black">15+ Miles</p>
-                  <p className="text-sm text-slate-text">Coverage radius</p>
+                  <p className="font-display font-bold text-near-black">County-wide</p>
+                  <p className="text-sm text-slate-text">Across West Sussex</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">
@@ -76,8 +79,8 @@ const Areas = () => {
                   <MapPin className="w-6 h-6 text-trust-blue" />
                 </div>
                 <div>
-                  <p className="font-display font-bold text-near-black">15+ Towns</p>
-                  <p className="text-sm text-slate-text">Areas served</p>
+                  <p className="font-display font-bold text-near-black">Towns & villages</p>
+                  <p className="text-sm text-slate-text">Regular service area</p>
                 </div>
               </div>
             </div>
@@ -85,7 +88,7 @@ const Areas = () => {
             {/* CTA */}
             <div className="bg-white rounded-2xl p-6 shadow-card">
               <p className="text-slate-text mb-4">
-                Not sure if we cover your area? Give us a call and we'll let you know!
+                Not sure if we cover your town or village? Give us a call and we'll let you know.
               </p>
               <a
                 href="tel:07475821221"
@@ -116,7 +119,7 @@ const Areas = () => {
                 ))}
               </div>
               <p className="text-sm text-slate-text mt-4 text-center">
-                And surrounding West Sussex areas
+                Plus villages and surrounding West Sussex areas
               </p>
             </div>
 
@@ -135,7 +138,7 @@ const Areas = () => {
                   <MapPin className="w-8 h-8 text-trust-blue" />
                 </div>
                 <p className="font-display font-bold text-near-black">West Sussex</p>
-                <p className="text-sm text-slate-text">Coastal & inland coverage</p>
+                <p className="text-sm text-slate-text">Coast, towns and inland villages</p>
               </div>
             </div>
           </div>

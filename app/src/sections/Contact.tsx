@@ -35,7 +35,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: 'Location',
-    value: 'Worthing, West Sussex',
+    value: 'West Sussex',
     href: null,
   },
 ]
